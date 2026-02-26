@@ -48,6 +48,3 @@ while True:
     else:
         print("Invalid Choice")
 
-
-print("Hello")
-print("")
