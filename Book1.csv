@@ -1,0 +1,11 @@
+,id,age,salary,city,experience,education
+0,1,25,50000,Delhi,2,Bachelor
+1,2,20,60000,Mumbai,3,Master
+2,3,45,120000,Delhi,20,PhD
+3,4,22,30000,Surat,1,Bachelor
+4,5,15,40000,Pune,0,High School
+5,6,35,50000,Mumbai,10,Master
+6,7,29,55000,Delhi,5,Bachelor
+8,8,60,300000,Bangalore,35,PhD
+9,9,27,48000,Pune,20,Bachelor
+10,10,150,100000,Mumbai,4,Master
