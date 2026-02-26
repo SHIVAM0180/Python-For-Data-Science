@@ -82,5 +82,3 @@ data = json.dumps(student_data,indent=4)
 f.write(data)
 
 #---------------------------- End Of Json ----------------------------------
-
-print("Hello,git")
